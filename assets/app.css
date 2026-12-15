@@ -1,0 +1,38 @@
+* {box-sizing:border-box}
+body {margin:0; background:#f4f6f9; color:#18253a; font:16px/1.5 system-ui,sans-serif}
+main,header {width:min(94%,880px); margin:0 auto}
+header,section,form,.task,nav,h1 {display:flex; gap:12px; align-items:center}
+header {padding:20px 0; font-size:14px; flex-wrap:wrap}
+header a {margin-right:auto; color:#374577}
+h1 {font-size:clamp(26px,5vw,42px); letter-spacing:-.05em}
+img {width:48px; border-radius:10px}
+section {background:#18253a; color:white; padding:24px; border-radius:16px; flex-wrap:wrap}
+section div,.name {flex:1; min-width:120px; overflow-wrap:anywhere}
+h2 {margin:4px 0; line-height:1.1; font-size:23px}
+section strong {font:26px monospace}
+section small {color:#a1efd2}
+input,button {padding:10px 13px; font:inherit; border:1px solid #cad0df; background:white; border-radius:8px; color:inherit}
+button {cursor:pointer; font-weight:600; font-size:14px}
+button:hover,button[aria-pressed=true],.primary {background:#3650ae; color:white; border-color:#3650ae}
+section button,section button:hover {background:#96f0cd; color:#132b2d; border:0}
+button:disabled {opacity:.5; cursor:default}
+nav {margin:32px 0 16px; gap:5px}
+form,.task {flex-wrap:wrap; margin-bottom:10px}
+input {flex:1; min-width:140px}
+.task {background:white; border:1px solid #e0e4ed; padding:14px; border-radius:10px; gap:8px}
+.task[draggable=true] {cursor:grab}
+small {display:block; color:#536580}
+time {font:16px monospace}
+p {font-size:14px; color:#566580}
+#error {color:#94222a}
+.notice {background:#e6ebff;padding:14px;border-radius:10px;color:#273968}
+#email {overflow-wrap:anywhere}
+summary {cursor:pointer;padding:12px 0;font-weight:600}
+#open {margin:24px 0}
+[hidden] {display:none}
+@media(max-width:600px){
+  section div, .name {flex-basis:100%}
+  .task button,nav button {padding:9px}
+  time {margin-right:auto}
+  form input {flex-basis:100%}
+}
